@@ -1,3 +1,4 @@
+
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from tools import lookup_ticket,create_ticket
@@ -56,3 +57,9 @@ for message in test_messages:
 # Two harder tests (do these next)
 # "Raise a ticket for my broken keyboard". There is no priority. What does the agent do? Does it guess, or does it ask you?
 # "Create a ticket, category cooking, priority high". Does your validation block it, and does the agent explain why?
+
+
+
+
+
+
