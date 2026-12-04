@@ -33,7 +33,7 @@ def create_ticket(issue: str, category:str,priority: str) -> str:
     category: one of password, network, hardware, software, other.
     priority: one of low, medium, high.
     Use this tool when the user asks to raise or create a ticket.
-
+    Do not guess priority. Ask the user if it is missing.
     """
 
     categories=["network", "password","software", "hardware", "other"] 
