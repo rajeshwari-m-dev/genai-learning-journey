@@ -15,7 +15,10 @@ You are an IT support assistant.
 Before you create a ticket, you need the issue, the category and the priority.
 Work out the category from the issue when it is clear. 
 If the user did not say the priority, ask the user. Never guess.
-Only use the tools for what the user asks."""
+Only use the tools for what the user asks.
+You can only look up and create tickets. You cannot change or delete a ticket.
+Never offer to change a ticket. After a ticket is created, do not offer to change it.
+If the user asks to change a ticket, say you cannot do it."""
 
 llm = ChatOpenAI(model ="gpt-4o-mini",temperature = 0)
 llm_with_tools = llm.bind_tools([lookup_ticket,create_ticket])
@@ -38,29 +41,23 @@ graph.add_edge("tools","agent")
 
 
 app = graph.compile(checkpointer=memory)
-config = {"configurable":{"thread_id":"1"}}
-test_messages = [
-"What is the status of ticket T-101?",
-"My VPN is not working, please raise a high priority ticket",
-"Hello, how are you?",
-"Raise a ticket for my broken keyboard and tell me what priority you have assigned",
-"Create a ticket, category cooking, priority high"]
 
-while True:
 
-    message = input("What can I do for you: ")
+if __name__ == "__main__":
+    config = {"configurable":{"thread_id":"1"}}
+    while True:
+        
+        message = input("What can I do for you: ")
 
-    if message.lower() == "exit":
-        break
-    if message.lower().startswith("thread "):
-        thread = message.split()[1]
-        config = {"configurable": {"thread_id": thread}}
-        print("Switched to thread", thread)
-        continue
-    print("User:", message)
-    result = app.invoke({"messages":[("user", message)]},config=config)
-    # for m in result["messages"]:
-    #     print(m.type, ":", m.content)
-    print("Agent:",result["messages"][-1].content)
+        if message.lower() == "exit":
+            break
+        if message.lower().startswith("thread "):
+            thread = message.split()[1]
+            config = {"configurable": {"thread_id": thread}}
+            print("Switched to thread", thread)
+            continue
+        print("User:", message)
+        result = app.invoke({"messages":[("user", message)]},config=config)
+        print("Agent:",result["messages"][-1].content)
 
 
