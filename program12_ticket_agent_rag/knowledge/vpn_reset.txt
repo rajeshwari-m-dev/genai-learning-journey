@@ -1,0 +1,8 @@
+NovaTech VPN Password Reset
+Employees can reset the VPN password without calling the helpdesk.
+Step 1: Open the self-service portal at portal.novatech.example.
+Step 2: Click "Forgot VPN password" and enter your employee ID.
+Step 3: A 6-digit code will be sent to your registered mobile number.
+Step 4: Enter the code and set a new password.
+The new VPN password works after 10 minutes.
+If you do not receive the code, raise an IT ticket with category password.

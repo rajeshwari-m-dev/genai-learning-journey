@@ -1,0 +1,7 @@
+NovaTech Wi-Fi Troubleshooting
+Staff must connect to the network named NovaTech-Staff. Visitors use NovaTech-Guest.
+If the Wi-Fi is slow or keeps disconnecting, first turn Wi-Fi off and on again.
+Next, forget the network and connect again with your employee ID and password.
+Restart your laptop and check if other people near you have the same problem.
+If many people are affected, the IT team may already be working on it.
+If the problem continues for more than one hour, raise an IT ticket with category network.

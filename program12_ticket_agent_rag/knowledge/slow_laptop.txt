@@ -1,0 +1,8 @@
+NovaTech Slow Laptop Guide
+If your laptop is slow, restart it first. Restart at least once a week.
+Close programs that you are not using, especially many browser tabs.
+Open Task Manager and check which program uses the most memory.
+Keep at least 15 percent of your disk free. Delete old files and empty the recycle bin.
+Install pending Windows updates.
+If the laptop is still slow after these steps, raise an IT ticket.
+Use category hardware if it overheats or makes noise, and category software in other cases.
